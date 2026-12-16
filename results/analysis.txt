@@ -1,0 +1,40 @@
+MERT-2: 14852 rows rescored, 0 verdict mismatches, 0 label mismatches
+HIERCOMP-1: 26880 Boolean rows rescored, 0 mismatches
+
+PLANNED
+  M1 text: 69.0% vs 70.5%: -0.015 [-0.059, +0.035] families 2W/9L p 0.0654 | operations 1.00x n=1074 | Holm p 0.2617 => NOT SUPPORTED
+  M2 grids: 70.9% vs 61.1%: +0.098 [+0.033, +0.180] families 11W/2L p 0.0225 | operations 1.00x n=880 | Holm p 0.1123 => NOT SUPPORTED
+  M3 logic: 19.4% vs 0.0%: +0.194 [+0.072, +0.330] families 10W/0L p 0.00195 | operations 1.00x n=880 | Holm p 0.01562 => SUPPORTED
+  M4 arithmetic: 56.7% vs 35.6%: +0.210 [+0.033, +0.398] families 11W/5L p 0.21 | operations 1.00x n=879 | Holm p 0.4202 => NOT SUPPORTED
+  M5 logic, MERT-2 vs V13: 19.4% vs 5.9%: +0.135 [+0.024, +0.254] families 7W/1L p 0.0703 | operations 0.48x n=880 | Holm p 0.2617 => NOT SUPPORTED
+  M6 arithmetic, MERT-2 vs V13: 56.7% vs 43.1%: +0.135 [-0.038, +0.309] families 13W/7L p 0.263 | operations 0.83x n=879 | Holm p 0.4202 => NOT SUPPORTED
+  C1 HIERCOMP G4 vs equal-ledger: 52.1% vs 29.9%: +0.221 [+0.075, +0.394] families 18W/5L p 0.0106 | operations 0.86x n=1920 | Holm p 0.07435 => NOT SUPPORTED
+  C2 HIERCOMP one round vs equal-ledger: 52.7% vs 29.9%: +0.228 [+0.084, +0.398] families 16W/4L p 0.0118 | operations 0.47x n=1920 | Holm p 0.07435 => NOT SUPPORTED
+
+SECONDARY, no verdicts
+  StrEditDSL: MERT2 vs DEDUP, per-task limit rule of MERT-2: 69.0% vs 70.2%: -0.012 [-0.058, +0.043] families 2W/9L p 0.0654 | operations 1.23x n=1074
+  StrEditDSL: MERT2 vs DEDUP, learning not charged:        69.0% vs 51.8%: +0.172 [+0.102, +0.251] families 19W/1L p 4.01e-05 | operations 1.54x n=1074
+  StrEditDSL: MERT2 vs DEDUP, equal total, new formulas:    68.6% vs 69.4%: -0.008 [-0.054, +0.044] families 2W/9L p 0.0654 | operations 1.00x n=952
+  StrEditDSL: MERT2 vs LAWS (no library), equal total:      69.0% vs 72.4%: -0.034 [-0.066, -0.009] families 1W/8L p 0.0391 | operations 1.00x n=1074
+  StrEditDSL: MERT2 vs V13, new formulas:                   68.6% vs 68.6%: +0.000 [+0.000, +0.000] families 0W/0L p 1 | operations 1.00x n=952
+  Grid2DDSL: MERT2 vs DEDUP, per-task limit rule of MERT-2: 70.9% vs 60.9%: +0.100 [+0.033, +0.183] families 11W/2L p 0.0225 | operations 1.11x n=880
+  Grid2DDSL: MERT2 vs DEDUP, learning not charged:        70.9% vs 56.6%: +0.143 [+0.063, +0.245] families 13W/2L p 0.00739 | operations 1.58x n=880
+  Grid2DDSL: MERT2 vs DEDUP, equal total, new formulas:    68.7% vs 57.8%: +0.109 [+0.038, +0.198] families 11W/2L p 0.0225 | operations 1.00x n=790
+  Grid2DDSL: MERT2 vs LAWS (no library), equal total:      70.9% vs 69.4%: +0.015 [-0.007, +0.041] families 8W/6L p 0.791 | operations 1.00x n=880
+  Grid2DDSL: MERT2 vs V13, new formulas:                   68.7% vs 68.6%: +0.001 [-0.003, +0.006] families 2W/1L p 1 | operations 1.00x n=790
+  LogicCircDSL: MERT2 vs DEDUP, per-task limit rule of MERT-2: 19.4% vs 2.3%: +0.172 [+0.055, +0.305] families 9W/0L p 0.00391 | operations 0.51x n=880
+  LogicCircDSL: MERT2 vs DEDUP, learning not charged:        19.4% vs 0.0%: +0.194 [+0.072, +0.330] families 10W/0L p 0.00195 | operations 1.59x n=880
+  LogicCircDSL: MERT2 vs DEDUP, equal total, new formulas:    18.0% vs 0.0%: +0.180 [+0.075, +0.291] families 10W/0L p 0.00195 | operations 1.00x n=812
+  LogicCircDSL: MERT2 vs LAWS (no library), equal total:      19.4% vs 18.1%: +0.014 [-0.002, +0.039] families 2W/1L p 1 | operations 1.50x n=880
+  LogicCircDSL: MERT2 vs V13, new formulas:                   18.0% vs 6.2%: +0.118 [+0.025, +0.213] families 7W/1L p 0.0703 | operations 0.48x n=812
+  ModArithDSL: MERT2 vs DEDUP, per-task limit rule of MERT-2: 56.7% vs 35.5%: +0.212 [+0.034, +0.399] families 11W/5L p 0.21 | operations 1.00x n=879
+  ModArithDSL: MERT2 vs DEDUP, learning not charged:        56.7% vs 23.0%: +0.337 [+0.143, +0.531] families 15W/4L p 0.0192 | operations 1.42x n=879
+  ModArithDSL: MERT2 vs DEDUP, equal total, new formulas:    54.4% vs 34.1%: +0.203 [+0.023, +0.403] families 10W/6L p 0.454 | operations 1.00x n=787
+  ModArithDSL: MERT2 vs LAWS (no library), equal total:      56.7% vs 67.5%: -0.108 [-0.177, -0.046] families 0W/8L p 0.00781 | operations 1.00x n=879
+  ModArithDSL: MERT2 vs V13, new formulas:                   54.4% vs 42.7%: +0.117 [-0.052, +0.292] families 12W/8L p 0.503 | operations 0.83x n=787
+  BOOL4 G4_META_EVAL vs G2_R1: 52.1% vs 52.7%: -0.006 [-0.016, +0.005] families 7W/14L p 0.189 | operations 1.84x n=1920
+  BOOL4 G2_R1 vs G1_ALG: 52.7% vs 30.3%: +0.224 [+0.082, +0.394] families 16W/4L p 0.0118 | operations 0.72x n=1920
+  BOOL4 G2_R1 vs HAND_BASELINE: 52.7% vs 48.9%: +0.038 [+0.004, +0.083] families 13W/5L p 0.0963 | operations 0.75x n=1920
+  BOOL4 G2_R1 vs RANDOM_LIB: 52.7% vs 28.1%: +0.246 [+0.108, +0.410] families 18W/4L p 0.00434 | operations 0.64x n=1920
+  REG8 G6_ZERO_SHOT vs OE_EQ_LEDGER_G6: 20.8% vs 25.0%: -0.042 [-0.076, -0.015] families 3W/16L p 0.00443 | operations 1.37x n=1920
+  SEQ1D G6_ZERO_SHOT vs OE_EQ_LEDGER_G6: 32.6% vs 38.6%: -0.061 [-0.112, -0.014] families 4W/8L p 0.388 | operations 0.83x n=1920
