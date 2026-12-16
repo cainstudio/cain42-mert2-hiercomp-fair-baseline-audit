@@ -1,0 +1,5 @@
+__pycache__/
+hiercomp/hiercomp
+dev/*.jsonl
+results/*.jsonl
+*.log

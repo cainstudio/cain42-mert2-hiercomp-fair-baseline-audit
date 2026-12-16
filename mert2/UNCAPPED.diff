@@ -1,0 +1,12 @@
+732,733c732,733
+<                             la = levels[c1][:36]
+<                             lb = levels[c2][:36]
+---
+>                             la = levels[c1][:20000]
+>                             lb = levels[c2][:20000]
+750,751c750,751
+<         if len(cur_lvl) > 140:
+<             cur_lvl = cur_lvl[:140]
+---
+>         if len(cur_lvl) > 20000:
+>             cur_lvl = cur_lvl[:20000]
